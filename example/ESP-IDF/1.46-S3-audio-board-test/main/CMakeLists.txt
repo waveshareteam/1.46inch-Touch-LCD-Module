@@ -1,0 +1,19 @@
+idf_component_register(
+                         SRCS 
+                              "./main.c" 
+                              "./EXIO/TCA9554PWR.c"
+                              "./LCD_Driver/esp_lcd_spd2010/esp_lcd_spd2010.c" 
+                              "./LCD_Driver/Display_SPD2010.c"     
+                              "./Touch_Driver/Touch_SPD2010.c"  
+                              "./LVGL_Driver/LVGL_Driver.c"
+                              "./I2C_Driver/I2C_Driver.c"
+
+                         INCLUDE_DIRS 
+                              "./LCD_Driver/esp_lcd_spd2010" 
+                              "./LCD_Driver"    
+                              "./Touch_Driver"
+                              "./LVGL_Driver" 
+                              "./EXIO"
+                              "./I2C_Driver"
+                              "."
+                       )
